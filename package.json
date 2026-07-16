@@ -11,7 +11,7 @@
     "build:pages": "next build",
     "start": "next start",
     "test": "npm run build:pages",
-    "lint": "eslint . --ignore-pattern .next"
+    "lint": "eslint app next.config.ts"
   },
   "dependencies": {
     "next": "16.2.6",

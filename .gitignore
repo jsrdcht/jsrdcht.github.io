@@ -38,6 +38,7 @@ yarn-error.log*
 /.wrangler/
 /outputs/
 /work/
+/tmp/
 
 # legacy local preview scaffolding
 /.openai/

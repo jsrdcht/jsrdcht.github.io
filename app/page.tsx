@@ -25,6 +25,8 @@ const published = [
     ),
     summary: "A data-poisoning framework that simulates malicious contrastive-learning gradients through noisy alignment.",
     links: [{ label: "Code", href: "https://github.com/jsrdcht/SSL-Backdoor" }],
+    image: "/papers/noisy-alignment-figure.png",
+    imageAlt: "Noisy Alignment intuition: aligning the trigger with the target while compressing unrelated features.",
     featured: true,
   },
   {
@@ -36,6 +38,8 @@ const published = [
     ),
     summary: "Coordinates frequency-domain signals and attention to guide mask sampling in self-supervised pre-training.",
     links: [{ label: "DOI", href: "https://doi.org/10.1109/TIP.2025.3592555" }],
+    image: "/papers/famt-overview.png",
+    imageAlt: "Overview of the FAMT masking and patch-throwing pipeline.",
   },
   {
     year: "2025",
@@ -44,6 +48,8 @@ const published = [
     authors: <><strong>Tuo Chen</strong> and Jie Gui</>,
     summary: "Studies the representations and training dynamics of masked distillation, with a simple learning-rate adjustment yielding strong fine-tuning performance.",
     links: [],
+    image: "/papers/masked-distillation-attention.jpg",
+    imageAlt: "Attention-distance analysis across transformer layers from the masked distillation study.",
   },
   {
     year: "2024",
@@ -57,6 +63,8 @@ const published = [
       { label: "DOI", href: "https://doi.org/10.1109/TPAMI.2024.3415112" },
       { label: "Resources", href: "https://github.com/guijiejie/SSL" },
     ],
+    image: "/papers/ssl-survey-pipeline.png",
+    imageAlt: "General pipeline of self-supervised pre-training and transfer to downstream tasks.",
     note: "ESI Top 1% Highly Cited Paper",
   },
 ];
@@ -72,9 +80,17 @@ const underReview = [
 ];
 
 function PaperCard({ paper }: { paper: (typeof published)[number] | (typeof underReview)[number] }) {
+  const hasImage = "image" in paper && typeof paper.image === "string";
+
   return (
-    <article className={`publication-card ${"featured" in paper && paper.featured ? "featured" : ""}`}>
-      <div className="paper-mark" aria-hidden="true">{paper.venue.split(" ")[0]}</div>
+    <article className={`publication-card ${hasImage ? "has-visual" : ""} ${"featured" in paper && paper.featured ? "featured" : ""}`}>
+      {hasImage ? (
+        <figure className="paper-visual">
+          <img src={paper.image} alt={("imageAlt" in paper && paper.imageAlt) || `Figure from ${paper.title}`} />
+        </figure>
+      ) : (
+        <div className="paper-mark" aria-hidden="true">{paper.venue.split(" ")[0]}</div>
+      )}
       <div className="paper-content">
         <div className="paper-heading">
           <h3>{paper.title}</h3>
