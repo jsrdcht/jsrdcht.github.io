@@ -1,16 +1,19 @@
 # Tuo Chen — Academic Homepage
 
-Personal academic homepage for Tuo Chen, built with Next.js and adapted from the [WowPage](https://github.com/WD7ang/WowPage) academic-page structure.
+Source for [https://jsrdcht.github.io/](https://jsrdcht.github.io/), adapted from
+[`w-r-s/academic-homepage-template`](https://github.com/w-r-s/academic-homepage-template).
+
+The static site is in `site/` and is deployed through GitHub Actions.
 
 ## Local development
 
 ```bash
-npm install
-npm run dev
+cd site
+python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Open <http://localhost:3000>.
+Open <http://127.0.0.1:8080/>.
 
 ## Deployment
 
-The site is exported as static HTML and automatically deployed to GitHub Pages from the `main` branch through `.github/workflows/deploy-pages.yml`.
+The site is automatically deployed to GitHub Pages from the `main` branch through `.github/workflows/deploy-pages.yml`.

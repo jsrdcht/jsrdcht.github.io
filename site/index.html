@@ -1,0 +1,213 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tuo Chen | Academic Homepage</title>
+  <meta name="author" content="Tuo Chen">
+  <meta name="description" content="Tuo Chen is a Ph.D. candidate at Southeast University researching self-supervised learning, representation learning, and trustworthy AI.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:title" content="Tuo Chen | Academic Homepage">
+  <meta property="og:description" content="Research in self-supervised learning, representation learning, and trustworthy AI.">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  <link rel="icon" type="image/jpeg" href="images/tuo/profile.jpg">
+  <style>
+    body, * { cursor: url('images/icon/cursor.png'), auto; }
+    a, a *, button { cursor: url('images/icon/cursor-pointer.png'), pointer !important; }
+  </style>
+</head>
+<body>
+  <table id="about" class="page-section page-root"><tbody><tr><td>
+    <table class="profile-table"><tbody><tr>
+      <td class="profile-copy">
+        <p class="profile-name"><name>Tuo Chen &nbsp;|&nbsp; 陈拓<span id="astronaut-btn" title="Copy bio">🧑‍🚀</span></name></p>
+        <p>
+          I am a Ph.D. candidate at the School of Cyber Science and Engineering,
+          <img class="inline-logo" src="images/tuo/logo-southeast-university.png" alt="Southeast University logo">
+          <a href="https://www.seu.edu.cn/" target="_blank" rel="noreferrer">Southeast University</a>, advised by Prof.
+          <a href="https://guijiejie.github.io/" target="_blank" rel="noreferrer">Jie Gui</a>.
+          My research focuses on self-supervised learning, representation learning, and trustworthy AI, especially backdoor attacks and defenses.
+        </p>
+        <p>I study how pretrained representations can remain useful, understandable, and secure.</p>
+        <div class="soft-divider"></div>
+        <p class="contact-links">
+          <span class="contact-line">
+            <a href="mailto:jsrdcht@gmail.com" id="email-copy" class="email-link" title="Click to copy email">Email: <span class="contact-sub">jsrdcht@gmail.com</span></a> &nbsp;/&nbsp;
+            <a href="https://scholar.google.com/citations?user=bStPloYAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a> &nbsp;/&nbsp;
+            <a href="https://github.com/jsrdcht" target="_blank" rel="noreferrer">GitHub</a> &nbsp;/&nbsp;
+            <a href="https://www.kaggle.com/jsrdcht" target="_blank" rel="noreferrer">Kaggle</a> &nbsp;/&nbsp;
+            <a href="https://www.zhihu.com/people/chen-tuo-2-41" target="_blank" rel="noreferrer">Zhihu</a>
+          </span>
+        </p>
+      </td>
+      <td class="profile-photo-cell"><img class="profile-photo" alt="Portrait of Tuo Chen" src="images/tuo/profile.jpg"></td>
+    </tr></tbody></table>
+
+    <nav class="section-links" aria-label="Page sections">
+      <a href="#news">News</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#service">Service</a><a href="#awards">Awards</a>
+    </nav>
+
+    <table id="news" class="section-table page-section"><tbody><tr><td>
+      <heading>News</heading>
+      <ul class="news-list-custom">
+        <li><span class="news-date-badge">Jul. 2026</span> Won a <span class="news-highlight">Silver Medal</span> in the Kaggle NeuralGoal competition, ranking <strong>36 / 3,061</strong>.</li>
+        <li><span class="news-date-badge">Jul. 2026</span> <strong>DEFUSE</strong> was accepted to <span class="news-highlight">ACM MM 2026</span>.</li>
+        <li><span class="news-date-badge">Jun. 2026</span> <strong>The Platonic Defense</strong> is available as an arXiv preprint.</li>
+        <li><span class="news-date-badge">2025</span> <strong>Backdooring Self-Supervised Contrastive Learning by Noisy Alignment</strong> appeared at ICCV 2025.</li>
+        <li><span class="news-date-badge">2024</span> Our self-supervised learning survey was published in IEEE TPAMI and recognized as an ESI Top 1% Highly Cited Paper.</li>
+      </ul>
+    </td></tr></tbody></table>
+
+    <section id="publications" class="page-section publication-section">
+      <heading>Publications</heading>
+      <p>Selected publications. My name is shown in <strong>bold</strong>. † Equal contribution. * Corresponding author.</p>
+      <div class="tag-filter" id="tagFilter">
+        <button class="tag-btn active" data-tag="all">All</button>
+        <button class="tag-btn" data-tag="trustworthy">Trustworthy AI</button>
+        <button class="tag-btn" data-tag="ssl">Self-Supervised Learning</button>
+        <button class="tag-btn" data-tag="masked">Masked Modeling</button>
+        <button class="tag-btn" data-tag="backdoor-attack">Backdoor Attacks</button>
+        <button class="tag-btn" data-tag="backdoor-defense">Backdoor Defenses</button>
+      </div>
+      <table class="publications-table"><tbody>
+        <tr data-tags="trustworthy,ssl,backdoor-defense">
+          <td class="paper-image-cell"><div class="paper-placeholder">arXiv<br>2026</div></td>
+          <td class="paper-info">
+            <a href="https://arxiv.org/abs/2606.29451" target="_blank" rel="noreferrer"><papertitle>The Platonic Defense: Backdoor Defense for Self-Supervised Encoders in the Era of Large-Scale Pre-training</papertitle></a><br>
+            <strong>Tuo Chen</strong>, Minjing Dong, Benlei Cui, Jian Liu, and Jie Gui<br>
+            <a href="https://arxiv.org/abs/2606.29451" target="_blank" rel="noreferrer">arXiv</a>
+            <br><em><strong>Preprint, 2026</strong></em>
+            <p>Detects representation anomalies by exploiting convergence patterns across large-scale pretrained encoders.</p>
+          </td>
+        </tr>
+        <tr class="featured-paper" data-tags="trustworthy,ssl,backdoor-defense">
+          <td class="paper-image-cell"><div class="paper-placeholder">ACM<br>MM<br>2026</div></td>
+          <td class="paper-info">
+            <papertitle>DEFUSE: Generalizable Backdoor Defense for Self-Supervised Encoders with Generative Priors</papertitle><br>
+            <strong>Tuo Chen</strong>, Jie Gui, Minjing Dong, Lanting Fang, Ju Jia, Benlei Cui, and Jian Liu<br>
+            <em><strong>ACM Multimedia (ACM MM), 2026</strong></em> · <span class="paper-note">Accepted</span>
+            <p>Projects representations back into pixel space with generative priors to diagnose anomalous behavior.</p>
+          </td>
+        </tr>
+        <tr data-tags="trustworthy,ssl,backdoor-attack">
+          <td class="paper-image-cell"><img src="images/tuo/papers/noisy-alignment-figure.png" alt="Noisy Alignment method overview"></td>
+          <td class="paper-info">
+            <papertitle>Backdooring Self-Supervised Contrastive Learning by Noisy Alignment</papertitle><br>
+            <strong>Tuo Chen</strong>, Jie Gui, Minjing Dong, Ju Jia, Lanting Fang, and Jian Liu<br>
+            <a href="https://github.com/jsrdcht/SSL-Backdoor" target="_blank" rel="noreferrer">Code</a>
+            <br><em><strong>IEEE/CVF International Conference on Computer Vision (ICCV), 2025</strong></em>
+            <p>A data-poisoning framework that simulates malicious contrastive-learning gradients through noisy alignment.</p>
+          </td>
+        </tr>
+        <tr data-tags="masked,ssl">
+          <td class="paper-image-cell"><img src="images/tuo/papers/famt-overview.png" alt="FAMT framework overview"></td>
+          <td class="paper-info">
+            <a href="https://doi.org/10.1109/TIP.2025.3592555" target="_blank" rel="noreferrer"><papertitle>Exploring the Coordination of Frequency and Attention in Masked Image Modeling</papertitle></a><br>
+            Jie Gui, <strong>Tuo Chen</strong>, Minjing Dong, Zhengqi Liu, Hao Luo, James Tin-Yau Kwok, and Yuan Yan Tang<br>
+            <a href="https://doi.org/10.1109/TIP.2025.3592555" target="_blank" rel="noreferrer">DOI</a>
+            <br><em><strong>IEEE Transactions on Image Processing (TIP), 2025</strong></em>
+            <p>Coordinates frequency-domain signals and attention to guide mask sampling in self-supervised pre-training.</p>
+          </td>
+        </tr>
+        <tr data-tags="masked,ssl">
+          <td class="paper-image-cell"><img src="images/tuo/papers/masked-distillation-attention.jpg" alt="Masked distillation attention analysis"></td>
+          <td class="paper-info">
+            <papertitle>Towards Understanding Masked Distillation</papertitle><br>
+            <strong>Tuo Chen</strong> and Jie Gui<br>
+            <em><strong>IEEE Conference on Research and Education in Science and Systems (CRESS), 2025</strong></em>
+            <p>Studies the representations and training dynamics of masked distillation.</p>
+          </td>
+        </tr>
+        <tr class="featured-paper" data-tags="ssl">
+          <td class="paper-image-cell"><img src="images/tuo/papers/ssl-survey-pipeline.png" alt="Self-supervised learning survey pipeline"></td>
+          <td class="paper-info">
+            <a href="https://doi.org/10.1109/TPAMI.2024.3415112" target="_blank" rel="noreferrer"><papertitle>A Survey on Self-Supervised Learning: Algorithms, Applications, and Future Trends</papertitle></a><br>
+            Jie Gui, <strong>Tuo Chen</strong>, Jing Zhang, Qiong Cao, Zhenan Sun, Hao Luo, and Dacheng Tao<br>
+            <a href="https://doi.org/10.1109/TPAMI.2024.3415112" target="_blank" rel="noreferrer">DOI</a> /
+            <a href="https://github.com/guijiejie/SSL" target="_blank" rel="noreferrer">Resources</a>
+            <br><em><strong>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2024</strong></em> · <span class="paper-note">ESI Top 1% Highly Cited Paper</span>
+            <p>A comprehensive review connecting the motivations, evolution, applications, and open questions of self-supervised learning.</p>
+          </td>
+        </tr>
+      </tbody></table>
+    </section>
+
+    <table id="experience" class="experience-table page-section"><tbody>
+      <tr><td colspan="2"><heading>Experience &amp; Education</heading></td></tr>
+      <tr><td class="experience-logo"><img src="images/tuo/logo-ant-group.png" alt="Ant Group logo"></td><td><strong>Ant Group</strong><br>Sep. 2024 – Present<br><strong>Research Intern</strong>, AI Identity Intelligence Team<br><span class="muted">Hangzhou, China · Manager: Jian Liu</span></td></tr>
+      <tr><td class="experience-logo"><img src="images/tuo/logo-damo-academy.jpeg" alt="DAMO Academy logo"></td><td><strong>Alibaba DAMO Academy</strong><br>Mar. 2022 – May 2022<br><strong>Research Intern</strong><br><span class="muted">Hangzhou, China · Manager: Dr. Hao Luo</span></td></tr>
+      <tr><td class="experience-logo"><img src="images/tuo/logo-southeast-university.png" alt="Southeast University logo"></td><td><strong>Southeast University</strong><br>Sep. 2021 – Dec. 2026 (expected)<br><strong>Ph.D. in Electronic Information</strong>, School of Cyber Science and Engineering<br><span class="muted">Supervisor: Prof. Jie Gui</span></td></tr>
+      <tr><td class="experience-logo"><img src="images/tuo/logo-southeast-university.png" alt="Southeast University logo"></td><td><strong>Southeast University</strong><br>Sep. 2019 – Jun. 2021<br><strong>M.Eng. in Electronic Information</strong><br><span class="muted">Supervisor: Prof. Changsheng Wang</span></td></tr>
+      <tr><td class="experience-logo"><img src="images/tuo/logo-lanzhou-university.png" alt="Lanzhou University logo"></td><td><strong>Lanzhou University</strong><br>Sep. 2015 – Jun. 2019<br><strong>B.Eng. in Information Security</strong></td></tr>
+    </tbody></table>
+
+    <section id="projects" class="page-section compact-section">
+      <heading>Open Source</heading>
+      <a class="project-feature" href="https://github.com/jsrdcht/SSL-Backdoor" target="_blank" rel="noreferrer">
+        <span class="project-kicker">Research Toolbox</span>
+        <strong>SSL-Backdoor</strong>
+        <p>An open-source toolbox for backdoor attacks and evaluation in self-supervised learning.</p>
+        <span>View on GitHub ↗</span>
+      </a>
+    </section>
+
+    <table id="service" class="section-table page-section"><tbody><tr><td>
+      <heading>Academic Service</heading>
+      <p><strong>Reviewer:</strong> ACM Computing Surveys, AAAI 2027, NeurIPS 2026, IEEE TIP, IEEE TPAMI, Neural Networks, IEEE TCSVT, NeurIPS 2025, IJCAI 2025, AAAI 2026, and ICLR 2026.</p>
+    </td></tr></tbody></table>
+
+    <table id="awards" class="section-table page-section"><tbody><tr><td>
+      <heading>Awards &amp; Honors</heading>
+      <ul class="award-list-custom">
+        <li><strong>2026</strong><span>Silver Medal, Kaggle NeuralGoal Competition · 36 / 3,061</span></li>
+        <li><strong>2024</strong><span>National Scholarship · Second Prize</span></li>
+        <li><strong>2023</strong><span>2nd Place, iBioHash Challenge · CVPR 2023 Workshop</span></li>
+        <li><strong>2022</strong><span>Second Place, Fine-Grained Image Analysis Challenge · ACCV 2022 Workshop</span></li>
+      </ul>
+    </td></tr></tbody></table>
+  </td></tr></tbody></table>
+
+  <section class="mountain-footer" aria-label="Footer landscape">
+    <div class="mountain-stage">
+      <picture>
+        <source type="image/webp" srcset="images/experience/background-960.webp 960w, images/experience/background-1440.webp 1440w, images/experience/background-1920.webp 1920w" sizes="100vw">
+        <img class="mountain-img" src="images/experience/background.jpeg" alt="Snowy mountain landscape" loading="lazy" decoding="async">
+      </picture>
+      <div class="mountain-content">
+        <h2>Keep Exploring</h2>
+        <p class="mountain-sub">Build representations that are useful, understandable, and secure.</p>
+        <a href="mailto:jsrdcht@gmail.com" class="mountain-cta"><span>Get in Touch</span></a>
+        <p class="mountain-footnote"><span>Tuo Chen · Academic Homepage</span><span class="mountain-updated">Last updated: August 2026.</span><span class="mountain-template">Adapted from the academic-homepage-template by w-r-s.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <button id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top" aria-label="Back to top">↑</button>
+  <div id="toast" class="toast-message">Copied</div>
+  <script>
+    const bio = "Tuo Chen is a Ph.D. candidate at Southeast University. His research focuses on self-supervised learning, representation learning, and trustworthy AI, especially backdoor attacks and defenses.";
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(showToast).catch(() => {
+        const area = document.createElement('textarea'); area.value = text; document.body.appendChild(area); area.select(); document.execCommand('copy'); area.remove(); showToast();
+      });
+    }
+    function showToast() { const toast = document.getElementById('toast'); toast.classList.add('show'); setTimeout(() => toast.classList.remove('show'), 1600); }
+    document.getElementById('astronaut-btn').addEventListener('click', () => copyText(bio));
+    document.getElementById('email-copy').addEventListener('click', (event) => { event.preventDefault(); copyText('jsrdcht@gmail.com'); });
+
+    const rows = Array.from(document.querySelectorAll('.publications-table tr[data-tags]'));
+    document.querySelectorAll('.tag-btn').forEach((button) => {
+      const tag = button.dataset.tag;
+      const count = tag === 'all' ? rows.length : rows.filter((row) => row.dataset.tags.split(',').includes(tag)).length;
+      button.insertAdjacentHTML('beforeend', '<span class="tag-count">' + count + '</span>');
+      button.addEventListener('click', () => {
+        document.querySelectorAll('.tag-btn').forEach((item) => item.classList.remove('active'));
+        button.classList.add('active');
+        rows.forEach((row) => { row.style.display = tag === 'all' || row.dataset.tags.split(',').includes(tag) ? '' : 'none'; });
+      });
+    });
+
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => backToTop.classList.toggle('visible', window.scrollY > 400), {passive:true});
+  </script>
+</body>
+</html>
